@@ -1,0 +1,82 @@
+/* Practice Through Play: colours and sizes up top */
+@font-face { font-family: Lora; src: url("fonts/Lora-Regular.ttf"); font-display: swap; }
+@font-face { font-family: Lora; font-style: italic; src: url("fonts/Lora-Italic.ttf"); font-display: swap; }
+@font-face { font-family: Lora; font-weight: 700; src: url("fonts/Lora-Bold.ttf"); font-display: swap; }
+
+:root {
+  --ink: #1d2a4d;          /* deep navy: text, header */
+  --paper: #fbf7ef;        /* warm paper */
+  --card: #ffffff;
+  --muted: #5b6275;
+  --gold: #f2c14e;         /* accent, shared with the mark */
+  --bees: #f5d43a;         /* each app's own colour */
+  --frog: #6fbf3f;
+  --run: #c9973f;
+  --line: #e7dfcf;
+  --wrap: 1080px;
+  --radius: 18px;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; background: var(--paper); color: var(--ink);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+  -webkit-font-smoothing: antialiased; }
+h1, h2, h3, .brand span { font-family: Lora, Georgia, serif; font-weight: 700; line-height: 1.15; }
+a { color: inherit; }
+.wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 24px; }
+.narrow { max-width: 720px; }
+
+/* header */
+.top { background: var(--ink); color: #fff; }
+.top-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; flex-wrap: wrap; }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-size: 19px; }
+.brand img { border-radius: 8px; box-shadow: 0 0 0 1px rgba(255,255,255,.15); }
+nav { display: flex; gap: 22px; font-size: 15px; }
+nav a { text-decoration: none; opacity: .85; }
+nav a:hover { opacity: 1; text-decoration: underline; text-underline-offset: 4px; }
+
+/* hero */
+.hero { background: var(--ink); color: #fff; padding: 72px 0 170px; }
+.eyebrow { text-transform: uppercase; letter-spacing: .14em; font-size: 13px; color: var(--gold); margin: 0 0 12px; font-weight: 600; }
+.hero h1 { font-size: clamp(40px, 6vw, 66px); margin: 0 0 18px; }
+.lede { font-size: 19px; max-width: 640px; opacity: .92; margin: 0 0 30px; }
+.hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+.btn { display: inline-block; padding: 12px 22px; border-radius: 999px; background: var(--gold); color: var(--ink);
+  font-weight: 650; text-decoration: none; font-size: 16px; }
+.btn:hover { filter: brightness(1.05); }
+.btn-quiet { background: transparent; color: inherit; box-shadow: inset 0 0 0 2px currentColor; }
+.btn:focus-visible, nav a:focus-visible, .links a:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+
+/* sections */
+section { padding: 72px 0; }
+h2 { font-size: 34px; margin: 0 0 28px; }
+
+/* apps */
+.apps { margin-top: -132px; padding-top: 0; }
+.apps h2 { color: #fff; margin-bottom: 22px; }
+.app-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.app { background: var(--card); border-radius: var(--radius); padding: 28px 26px 24px; border-top: 6px solid var(--c);
+  box-shadow: 0 1px 2px rgba(29,42,77,.06), 0 10px 30px rgba(29,42,77,.08); display: flex; flex-direction: column; }
+.app-bees { --c: var(--bees); } .app-frog { --c: var(--frog); } .app-run { --c: var(--run); }
+.app-icon { width: 76px; height: 76px; border-radius: 22%; margin-bottom: 14px; }
+.app-skill { margin: 0; font-size: 13px; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); font-weight: 600; }
+.app h3 { font-size: 24px; margin: 4px 0 10px; }
+.app p { margin: 0 0 12px; }
+.price { font-size: 15px; color: var(--muted); margin-top: auto !important; padding-top: 6px; }
+.links { display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 15px; font-weight: 600; }
+.links a { text-decoration: underline; text-decoration-color: var(--c); text-decoration-thickness: 3px; text-underline-offset: 4px; }
+
+/* printables + about */
+.printables { background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.printables p, .about p { margin: 0 0 22px; }
+.printables .btn-quiet { color: var(--ink); }
+.contact { color: var(--muted); }
+
+footer { padding: 28px 0 40px; color: var(--muted); font-size: 14px; }
+
+@media (max-width: 860px) {
+  .app-grid { grid-template-columns: 1fr; }
+  .hero { padding: 48px 0 160px; }
+}
