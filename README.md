@@ -13,7 +13,9 @@ open http://localhost:8000.
   colour from `--bees`, `--frog` or `--run`.
 - `images/mark.svg`: the logo mark and favicon (a play button with a note).
 - `images/*-icon.png`: the app icons, 256 px, from `bees-keys-website/images`.
-- `fonts/`: Lora, the same files the Rhythm Run site uses.
+- `fonts/BricolageGrotesque.ttf`: the brand font (chosen 2026-12-11), one variable file for every weight,
+  used for headings and text alike. Free under the SIL Open Font License (`fonts/OFL-BricolageGrotesque.txt`),
+  so it can also go on printables and in the apps.
 - `CNAME`: points GitHub Pages at practicethroughplay.com.
 
 ## The printables move
