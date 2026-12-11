@@ -63,6 +63,9 @@ h2 { font-size: 34px; margin: 0 0 28px; }
   box-shadow: 0 1px 2px rgba(29,42,77,.06), 0 10px 30px rgba(29,42,77,.08); display: flex; flex-direction: column; }
 .app-bees { --c: var(--bees); } .app-frog { --c: var(--frog); } .app-run { --c: var(--run); }
 .app-icon { width: 76px; height: 76px; border-radius: 22%; margin-bottom: 14px; }
+.app-icon-link { align-self: flex-start; border-radius: 22%; }
+.app-icon-link .app-icon { display: block; transition: transform .15s ease, box-shadow .15s ease; }
+.app-icon-link:hover .app-icon, .app-icon-link:focus-visible .app-icon { transform: translateY(-2px); box-shadow: 0 6px 14px rgba(29,42,77,.22); }
 .app-skill { margin: 0; font-size: 13px; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); font-weight: 600; }
 .app h3 { font-size: 24px; margin: 4px 0 10px; }
 .app p { margin: 0 0 12px; }
