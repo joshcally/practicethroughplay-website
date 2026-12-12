@@ -1,1 +1,7 @@
 .DS_Store
+
+# Old Quarter Rooftops build: the published-book backup and build output hold the
+# full book, and GitHub Pages serves everything committed (they must stay private
+# once the page switches to the sample on Jan 1, 2027).
+tools/old-quarter-rooftops/build/
+tools/old-quarter-rooftops/*.pdf
