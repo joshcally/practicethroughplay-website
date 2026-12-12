@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Get free piano printables by email: Practice Through Play</title>
+  <meta name="description" content="Join the Practice Through Play list and get every new free printable for piano lessons by email." />
+
+  <!-- The link for social media captions and the Instagram bio:
+       https://practicethroughplay.com/signup. One phone screen with one job: the
+       email-list button (a mailto, since the site has no backend; the same
+       link the resource pages use). Self-contained (the look of the old
+       beeskeysapp.com/signup page), so it does not load styles.css. -->
+
+  <!-- The resources page is the one that should rank; this is a doorway. -->
+  <meta name="robots" content="noindex, follow" />
+  <link rel="canonical" href="https://practicethroughplay.com/signup" />
+  <meta name="theme-color" content="#0a0d1e" />
+
+  <link rel="icon" type="image/png" sizes="64x64" href="images/favicon.png" />
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
+
+  <meta property="og:site_name" content="Practice Through Play" />
+  <meta property="og:title" content="Get free piano printables by email" />
+  <meta property="og:description" content="Join the Practice Through Play list and get every new free printable by email." />
+  <meta property="og:image" content="https://practicethroughplay.com/images/bee-logo.png" />
+  <meta property="og:url" content="https://practicethroughplay.com/signup" />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --sky-top: #3f9ae6;
+      --sky:     #79c4ee;
+      --sun:     #fbe38e;
+      --meadow:  #7cb342;
+      --comb:    #f5c842;
+      --ink:     #232323;
+      --ink-soft:#55565a;
+      --white:   #ffffff;
+      --ui: 'Nunito', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body { height: 100%; }
+
+    body {
+      font-family: var(--ui);
+      color: var(--ink);
+      -webkit-font-smoothing: antialiased;
+      /* Rhythm Run night sky: plain-dot stars (images/stars.png, a seamless
+         tile) over the navy gradient used on the ad cards. */
+      background: url("images/stars.png") 0 0 / 360px 360px repeat,
+                  linear-gradient(180deg, #0a0d1e 0%, #131c3d 100%);
+      background-color: #0a0d1e;
+      background-attachment: fixed;
+      min-height: 100svh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: clamp(0.75rem, 3vh, 1.5rem) 1rem;
+      padding-top: max(clamp(0.75rem, 3vh, 1.5rem), env(safe-area-inset-top));
+      padding-bottom: max(clamp(0.75rem, 3vh, 1.5rem), env(safe-area-inset-bottom));
+    }
+
+    main {
+      width: 100%;
+      max-width: 22rem;
+      display: flex;
+      flex-direction: column;
+      gap: clamp(0.5rem, 1.6vh, 0.9rem);
+    }
+
+    .card {
+      background: #fbf7ef;
+      border-radius: 1.15rem;
+      padding: clamp(0.8rem, 2.2vh, 1.1rem) clamp(0.85rem, 4vw, 1.1rem);
+      box-shadow: 0 8px 24px rgba(31, 33, 28, 0.16),
+                  inset 0 1px 0 rgba(255, 255, 255, 0.9);
+    }
+
+    .card h1 {
+      font-size: 1.2rem;
+      font-weight: 900;
+      line-height: 1.15;
+    }
+
+    .card p {
+      font-size: 0.85rem;
+      color: var(--ink-soft);
+      font-weight: 600;
+      margin-top: 0.1rem;
+    }
+
+    .btn {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 3rem;
+      padding: 0.45rem 0.6rem;
+      border-radius: 999px;
+      text-decoration: none;
+      text-align: center;
+      line-height: 1.15;
+      background: linear-gradient(180deg, #fde08a 0%, var(--comb) 46%, #eda92a 100%);
+      color: #2a2208;
+      border: 1px solid rgba(180, 120, 20, 0.35);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.7),
+                  0 4px 10px rgba(160, 110, 20, 0.24);
+    }
+
+    .btn:active { transform: translateY(1px); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.7); }
+
+    .btn-sub  { font-size: 0.68rem; font-weight: 600; opacity: 0.72; }
+    .btn-main { font-size: 1rem; font-weight: 800; }
+
+    .card .btn { margin-top: 0.7rem; }
+
+    .tiny {
+      font-size: 0.72rem;
+      color: var(--ink-soft);
+      opacity: 0.8;
+      margin-top: 0.55rem;
+      text-align: center;
+    }
+
+    .more {
+      text-align: center;
+      font-size: 0.85rem;
+      font-weight: 700;
+      line-height: 1.6;
+    }
+
+    .more a {
+      color: #f3ead8;
+      text-decoration: underline;
+      text-decoration-thickness: 1.5px;
+      text-underline-offset: 0.15em;
+    }
+
+    .more span { color: #f3ead8; opacity: 0.55; margin: 0 0.4rem; }
+
+  </style>
+</head>
+<body>
+
+  <main>
+    <!-- No backend (static GitHub Pages), so this opens the reader's mail
+         app, the same as the button on every resource page. -->
+    <section class="card" aria-labelledby="list">
+      <h1 id="list">Join the email list</h1>
+      <p>Get new free printables, app updates, and occasional product news.</p>
+      <a class="btn" href="mailto:practicethroughplay@gmail.com?subject=Send%20me%20new%20Practice%20Through%20Play%20freebies&amp;body=Please%20let%20me%20know%20when%20there%20are%20new%20free%20printables%20and%20resources.">
+        <span class="btn-main">Send me the freebies!</span>
+      </a>
+      <p class="tiny">Free · unsubscribe anytime</p>
+    </section>
+
+    <p class="more">
+      <a href="resources/">Browse the free printables</a>
+      <span>·</span>
+      <a href="./">practicethroughplay.com</a>
+    </p>
+  </main>
+
+</body>
+</html>
