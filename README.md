@@ -21,7 +21,7 @@ open http://localhost:8000.
   colour from `--bees`, `--frog` or `--run`.
 - `images/bee-logo.png`: the header logo (since 2026-12-12), the printables' bee from
   `bees-keys-website/images/bee-icon-large.png` with a white edge added so it reads on navy.
-- `images/mark.svg`: the old play-button mark, still used as the favicon.
+- `images/favicon.png`, `images/apple-touch-icon.png`, `favicon.ico`: the bee, as the browser-tab and home-screen icon.
 - `images/*-icon.png`: the app icons, 256 px, from `bees-keys-website/images`.
 - `fonts/BricolageGrotesque.ttf`: the brand font (chosen 2026-12-11), one variable file for every weight,
   used for headings and text alike. Free under the SIL Open Font License (`fonts/OFL-BricolageGrotesque.txt`),
