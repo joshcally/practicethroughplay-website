@@ -38,6 +38,15 @@ a { color: inherit; }
 nav { display: flex; gap: 22px; font-size: 15px; }
 nav a { text-decoration: none; opacity: .85; }
 nav a:hover { opacity: 1; text-decoration: underline; text-underline-offset: 4px; }
+/* Phones: the header wraps, so the bee and title sit on their own centred row with
+   breathing room, and the menu becomes an even row of tap targets under a hairline. */
+@media (max-width: 640px) {
+  .top-row { justify-content: center; row-gap: 8px; min-height: 0; padding-top: 12px; }
+  .brand { font-size: 18px; }
+  .brand img { height: 34px; }
+  nav { width: 100%; gap: 0; border-top: 1px solid rgba(255, 255, 255, .14); }
+  nav a { flex: 1; text-align: center; padding: 11px 4px 12px; }
+}
 
 /* hero */
 .hero { background: var(--ink); color: #fff; padding: 44px 0 140px; }
