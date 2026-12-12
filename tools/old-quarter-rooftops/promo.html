@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<!-- Page 2 of a Rhythm Run sheet music collection: the full-page Rhythm Run ad.
+     Filled in and printed to one landscape US Letter page by promo.py; reusable for
+     later volumes by changing the levels in promo.py. Avoid dated wording ("out now",
+     "new"): the PDF stays in circulation for years. -->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<style>
+  @font-face { font-family: "Lora"; src: url("{{FONTS}}/Lora-Regular.ttf"); font-weight: 400; }
+  @font-face { font-family: "Lora"; src: url("{{FONTS}}/Lora-Bold.ttf"); font-weight: 700; }
+  @page { size: 11in 8.5in; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; width: 1056px; height: 816px; overflow: hidden; }
+  body { background: #fff; color: #1d2a4d; font-family: "Lora", serif;
+    display: flex; flex-direction: column; align-items: center; text-align: center; padding-top: 34px; }
+
+  /* White page so it prints kindly: the game's own logo, then the gameplay panel
+     cut from the approved email art along its gold frame (no navy sky, no "Out now"). */
+  .logo { width: 330px; display: block; }
+  .art { width: 650px; display: block; margin-top: 18px; }
+  .store { display: block; }
+
+  h1 { margin: 22px 0 0; font-size: 31px; font-weight: 700; letter-spacing: -.005em; }
+  .lede { margin: 8px 0 0; font-size: 17px; color: #5b6275; }
+
+  .rule { width: 780px; height: 1px; background: #e2cf9f; margin: 22px 0 20px; }
+
+  .cta { display: flex; align-items: center; gap: 28px; text-align: left; text-decoration: none; color: inherit; }
+  .qr { width: 118px; height: 118px; flex: none; }
+  .qr img { width: 100%; height: 100%; display: block; image-rendering: pixelated; }
+  .free { margin: 0; font-size: 33px; font-weight: 700; color: #a07a32; line-height: 1.1; }
+  .match { margin: 8px 0 0; font-size: 19px; }
+  .scan { margin: 10px 0 0; font-size: 15px; color: #5b6275; letter-spacing: .02em; }
+</style>
+</head>
+<body>
+  <a class="store" href="{{APP_STORE}}"><img class="logo" src="{{LOGO}}" alt="Rhythm Run: Clockwork City" /></a>
+  <a class="store" href="{{APP_STORE}}"><img class="art" src="{{ART}}" alt="Rhythm Run gameplay" /></a>
+  <h1>Experience the music before playing it at the piano.</h1>
+  <p class="lede">Explore 100 levels of rhythm-reading challenges, each featuring original music.</p>
+  <div class="rule"></div>
+  <a class="cta" href="{{APP_STORE}}">
+    <span class="qr"><img src="{{QR}}" alt="" /></span>
+    <span>
+      <p class="free">Play the first {{FREE}} levels for free!</p>
+      <p class="match">{{MATCH}}</p>
+      <p class="scan">Scan to download Rhythm Run on the App Store</p>
+    </span>
+  </a>
+</body>
+</html>
