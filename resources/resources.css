@@ -109,7 +109,7 @@ main:has(#topic-studio-tools:checked) .res-list > li:not([data-topics~="studio-t
 .post-body p, .post-body li { color: var(--muted); }
 .post-body strong { color: var(--ink); }
 .post-body h2 { font-size: 26px; margin: 44px 0 14px; }
-.post-body ul { padding-left: 22px; }
+.post-body ul, .post-body ol { padding-left: 22px; }
 .post-body li { margin-bottom: 6px; }
 .dl-band > .dl-cta:first-child { margin-top: 0; }
 .post-body .post-lede { font-size: 19px; color: var(--ink); }
